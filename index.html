@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="pt">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Aguda House – Casa de Férias</title>
+
+        <meta name="description" content="Aguda House – Casa de férias moderna junto à Praia da Aguda. Ideal para famílias, casais e grupos. Reserva disponível via Airbnb.">
+        <meta name="keywords" content="Aguda House, casa de férias, Praia da Aguda, alojamento, Airbnb, beach house">
+        <meta name="author" content="Aguda House">
+        <link rel="canonical" href="https://seudominio.com/">
+
+        <!-- Google Fonts -->
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+        <!-- Bootstrap -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+        <!-- GLightbox -->
+        <link href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" rel="stylesheet">
+
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body class="tema-praia-dark">
+
+        <!-- NAVBAR -->
+        <nav class="navbar navbar-expand-lg navbar-light shadow-sm py-3 sticky-top">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <img src="img/logo-picasso.png" alt="Aguda House" class="logo">
+                </a>
+
+                <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+                    <span class="toggler-icon">
+                        <span></span>
+                    </span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+                        <li class="nav-item"><a class="nav-link" data-i18n="nav.about" href="#sobre">Sobre</a></li>
+                        <li class="nav-item"><a class="nav-link" data-i18n="nav.photos" href="#fotos">Fotos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#comodidades" data-i18n="nav.amenities">Comodidades</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#localizacao" data-i18n="nav.location">Localização</a></li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle d-flex align-items-center gap-2"
+                               href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                <img src="img/flag-pt.png" class="flag-icon" alt="Português" id="currentLanguageFlag">
+                                <span id="currentLanguageLabel">PT</span>
+                            </a>
+
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item d-flex align-items-center gap-2" href="#" data-lang="pt">
+                                        <img src="img/flag-pt.png" class="flag-icon" alt="Português">
+                                        Português
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a class="dropdown-item d-flex align-items-center gap-2" href="#" data-lang="en">
+                                        <img src="img/flag-en.png" class="flag-icon" alt="English">
+                                        English
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a class="dropdown-item d-flex align-items-center gap-2" href="#" data-lang="es">
+                                        <img src="img/flag-es.png" class="flag-icon" alt="Español">
+                                        Español
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="btn btn-brand ms-lg-3 mt-3 mt-lg-0" href="https://airbnb.com" target="_blank" rel="noopener noreferrer" data-i18n="nav.book">
+                                Reservar
+                            </a>
+                        </li>
+
+                        <li class="nav-item d-flex align-items-center ms-lg-3 mt-3 mt-lg-0">
+                            <div class="theme-switch">
+                                <input type="checkbox" id="themeToggle">
+                                <label for="themeToggle"></label>
+                            </div>
+                        </li>
+
+                    </ul>
+
+
+
+                </div>
+            </div>
+        </nav>
+
+        <!-- HERO -->
+        <header class="hero">
+            <div class="container">
+                <div class="hero-content text-center text-lg-start">
+
+                    <h1 class="fw-bold mb-3" data-i18n="hero.title">Aguda House</h1>
+                    <p class="mb-4" data-i18n="hero.text">
+                        Uma casa de férias moderna, luminosa e confortável, a poucos minutos do mar.
+                        O espaço ideal para descansar, aproveitar a praia e viver dias tranquilos em família ou com amigos.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="https://airbnb.com" data-i18n="hero.bookNow" target="_blank" rel="noopener noreferrer" class="btn btn-brand btn-lg">
+                            Reservar Agora
+                        </a>
+                        <a href="#fotos" data-i18n="hero.viewPhotos" class="btn btn-brand btn-lg">
+                            Ver Fotos
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- RESUMO RÁPIDO -->
+        <div class="summary-bar pb-3">
+            <div class="container">
+                <div class="summary-card">
+                    <div class="row g-2">
+                        <div class="col-6 col-md-3">
+                            <div class="summary-item">
+                                <strong data-i18n="summary.guests.title">6 hóspedes</strong>
+                                <span data-i18n="summary.guests.text">Capacidade máxima</span>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="summary-item">
+                                <strong data-i18n="summary.rooms.title">3 quartos</strong>
+                                <span data-i18n="summary.rooms.text">Conforto para todos</span>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="summary-item">
+                                <strong data-i18n="summary.bathrooms.title">2 casas de banho</strong>
+                                <span data-i18n="summary.bathrooms.text">Espaço funcional</span>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="summary-item">
+                                <strong data-i18n="summary.beach.title">Perto da praia</strong>
+                                <span data-i18n="summary.beach.text">A poucos minutos</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SOBRE -->
+        <section id="sobre" class="py-5">
+            <div class="container">
+                <div class="text-center mb-4">
+                    <h2 class="section-title" data-i18n="about.title">Sobre a Aguda House</h2>
+                    <p class="section-subtitle" data-i18n="about.subtitle">
+                        Um espaço pensado para férias tranquilas junto ao mar, com conforto, luz natural e uma atmosfera acolhedora.
+                    </p>
+                </div>
+
+                <p class="about-text text-center" data-i18n="about.text">
+                    A Aguda House é uma casa de férias moderna situada em zona habitacional tranquila a poucos minutos da Praia da Aguda.
+                    Ideal para famílias, casais ou pequenos grupos que procuram conforto, tranquilidade e proximidade ao mar.
+                    Com divisões luminosas, áreas amplas e um ambiente acolhedor, oferece o cenário perfeito para descansar,
+                    desfrutar da costa e viver dias relaxantes com toda a comodidade, incluindo um amplo pátio exterior
+                    ideal para refeições ao ar livre e momentos de convívio.
+                </p>
+            </div>
+        </section>
+
+        <!-- FOTOS -->
+        <section id="fotos" class="py-5 section-fotos">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 class="section-title" data-i18n="photos.title">Fotos</h2>
+                    <p class="section-subtitle" data-i18n="photos.subtitle">
+                        Descobre os espaços da casa e o ambiente que te espera durante a estadia.
+                    </p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-lg-7">
+                        <a href="img/vista-principal.jpeg" class="galeria-item">
+                            <div class="gallery-card gallery-main">
+                                <img src="img/vista-principal.jpeg" alt="Vista principal da Aguda House" class="img-fluid" data-i18n-alt="photos.img.main">
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="col-lg-5">
+                        <div class="row g-4">
+                            <div class="col-6 col-lg-12">
+                                <a href="img/cozinha-sala.jpeg" class="galeria-item">
+                                    <div class="photo-card gallery-small">
+                                        <img src="img/cozinha-sala.jpeg" alt="Cozinha-Sala" class="img-fluid" data-i18n-alt="photos.img.kitchen">
+                                    </div>
+                                </a>
+                            </div>
+
+                            <div class="col-6 col-lg-12">
+                                <a href="img/sala-jantar.jpeg" class="galeria-item">
+                                    <div class="photo-card gallery-small">
+                                        <img src="img/sala-jantar.jpeg" alt="Sala-Jantar" class="img-fluid" data-i18n-alt="photos.img.dining">
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-6 col-lg-3">
+                        <a href="img/cama2.jpeg" class="galeria-item">
+                            <div class="photo-card gallery-small">
+                                <img src="img/cama2.jpeg" alt="Cama" class="img-fluid" data-i18n-alt="photos.img.bed1">
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="col-6 col-md-6 col-lg-3">
+                        <a href="img/cama3.jpeg" class="galeria-item">
+                            <div class="photo-card gallery-small">
+                                <img src="img/cama3.jpeg" alt="Cama" class="img-fluid" data-i18n-alt="photos.img.bed2">
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="col-6 col-md-6 col-lg-3">
+                        <a href="img/cama4.jpeg" class="galeria-item">
+                            <div class="photo-card gallery-small">
+                                <img src="img/cama4.jpeg" alt="Cama" class="img-fluid" data-i18n-alt="photos.img.bed3">
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="col-6 col-md-6 col-lg-3">
+                        <a href="img/casa-de-banho.jpeg" class="galeria-item">
+                            <div class="photo-card gallery-small">
+                                <img src="img/casa-de-banho.jpeg" alt="Casa-de-Banho" class="img-fluid" data-i18n-alt="photos.img.bathroom">
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <p class="text-center text-muted mt-3 mb-0" data-i18n="photos.text">
+                    Explora mais imagens do interior, exterior e envolvente na galeria completa.
+                </p>
+
+                <div class="text-center mt-4">
+                    <a href="galeria.html" class="btn btn-brand" data-i18n="photos.viewGallery">
+                        Ver galeria completa
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- COMODIDADES -->
+        <section id="comodidades" class="py-5" style="background: var(--areia);">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 class="section-title" data-i18n="amenities.title">Comodidades</h2>
+                    <p class="section-subtitle" data-i18n="amenities.subtitle">
+                        Tudo o que precisas para uma estadia confortável.
+                    </p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <ul class="amenities-list">
+                            <li data-i18n="amenities.wifi">🌐 Wi-Fi rápido</li>
+                            <li data-i18n="amenities.kitchen">🍳 Cozinha equipada</li>
+                            <li data-i18n="amenities.bedlinen">🛏️ Roupa de cama incluída</li>
+                            <li data-i18n="amenities.towels">🚿 Toalhas incluídas</li>
+                        </ul>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <ul class="amenities-list">
+                            <li data-i18n="amenities.tv">📺 TV/Sala</li>
+                            <li data-i18n="amenities.coffee">☕ Máquina de café</li>
+                            <li data-i18n="amenities.washing">🧺 Máquina de lavar</li>
+                            <li data-i18n="amenities.heating">🌡️ Aquecimento</li>
+                        </ul>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <ul class="amenities-list">
+                            <li data-i18n="amenities.parking">🚗 Estacionamento/Garagem</li>
+                            <li data-i18n="amenities.beach">🌊 Perto da praia</li>
+                            <li data-i18n="amenities.terrace">☀️ Terraço / varanda / barbecue</li>
+                            <li data-i18n="amenities.family">👨‍👩‍👧‍👦 Ideal para famílias</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LOCALIZAÇÃO -->
+        <section id="localizacao" class="py-5">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 class="section-title" data-i18n="location.title">Localização</h2>
+                    <p class="section-subtitle" data-i18n="location.subtitle">
+                        Uma zona tranquila e próxima do mar, perfeita para descansar e explorar a costa.
+                    </p>
+                </div>
+
+                <div class="row g-4 align-items-stretch">
+                    <div class="col-lg-5">
+                        <div class="location-box">
+                            <h4 class="mb-3" data-i18n="location.boxTitle">Perto do mar e com excelente acesso</h4>
+                            <p class="mb-3" data-i18n="location.text">
+                                A Aguda House está situada numa zona calma e agradável, a poucos minutos da praia.
+                                É o local ideal para quem procura descanso, passeios junto ao mar e uma estadia confortável
+                                com fácil acesso aos pontos principais da zona.
+                            </p>
+
+                            <ul class="location-list">
+                                <li data-i18n="location.item1">Praia a curta distância</li>
+                                <li data-i18n="location.item2">Zona tranquila</li>
+                                <li data-i18n="location.item3">Boa base para férias em família</li>
+                                <li data-i18n="location.item4">Acesso simples a comércio e restauração</li>
+                            </ul>
+
+                            <a href="https://maps.app.goo.gl/B1d5DYmUaHpDi6kx8" target="_blank" rel="noopener noreferrer" class="btn btn-brand" data-i18n="location.button">
+                                Ver no Google Maps
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-7">
+                        <div class="map-box">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12035.180827757353!2d-8.666213427369819!3d41.05160737320365!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd247a0be8292925%3A0xfd6ba4862713efd3!2sPraia%20da%20Aguda!5e0!3m2!1spt-PT!2spt!4v1773766187027!5m2!1spt-PT!2spt"
+                                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- INFORMAÇÕES DA ESTADIA -->
+        <section id="informacoes" class="py-5 section-info">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 class="section-title" data-i18n="info.title">Informações da Estadia</h2>
+                    <p class="section-subtitle" data-i18n="info.subtitle">
+                        Detalhes importantes sobre serviços, pagamentos e regras da propriedade.
+                    </p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-lg-4">
+                        <div class="info-card">
+                            <h4 class="mb-3" data-i18n="info.services.title">Serviços incluídos</h4>
+
+                            <div class="info-item">
+                                <span data-i18n="info.services.cleaning">Limpeza final</span>
+                                <span class="badge-included" data-i18n="info.services.included">Incluído</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4">
+                        <div class="info-card">
+                            <h4 class="mb-3" data-i18n="info.payment.title">Métodos de pagamento</h4>
+
+                            <ul class="payment-list">
+                                <li data-i18n="info.payment.apple">Apple Pay</li>
+                                <li data-i18n="info.payment.card">Cartão de crédito</li>
+                                <li data-i18n="info.payment.google">Google Pay</li>
+                                <li data-i18n="info.payment.paypal">PayPal</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4">
+                        <div class="info-card">
+                            <h4 class="mb-3" data-i18n="info.rules.title">Regras da propriedade</h4>
+
+                            <ul class="rules-list">
+                                <li data-i18n="info.rules.checkin">Check-in: 15:00 – 23:00</li>
+                                <li data-i18n="info.rules.checkout">Check-out: até 12:00</li>
+                                <li data-i18n="info.rules.children">Crianças são bem-vindas</li>
+                                <li data-i18n="info.rules.pets">Animais não permitidos</li>
+                                <li data-i18n="info.rules.smoking">Não é permitido fumar no interior da Casa</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA FINAL -->
+        <section class="py-5">
+            <div class="container">
+                <div class="cta-section text-center">
+                    <h2 class="mb-3" data-i18n="cta.title">
+                        Pronto para a tua próxima estadia junto ao mar?
+                    </h2>
+
+                    <p class="mb-4 mx-auto" style="max-width: 700px;" data-i18n="cta.text">
+                        Reserva a Aguda House e desfruta de dias tranquilos, conforto e proximidade à praia
+                        num espaço pensado para relaxar e aproveitar cada momento.
+                    </p>
+
+                    <a href="https://airbnb.com" target="_blank" rel="noopener noreferrer"
+                       class="btn btn-light btn-lg px-4" data-i18n="cta.button">
+                        Ver disponibilidade e reservar
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="py-4 text-center">
+            <div class="container">
+                <p data-i18n="footer.text">
+                    © 2026 Aguda House – Todos os direitos reservados
+                </p>
+            </div>
+        </footer>
+
+        <!-- Scripts -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+        <script>
+            const lightbox = GLightbox({
+                selector: '.galeria-item'
+            });
+        </script>
+
+        <button id="scrollTopBtn" aria-label="Voltar ao topo">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M6 14L12 8L18 14" stroke="white" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+        </button>
+
+        <script>
+            const scrollBtn = document.getElementById("scrollTopBtn");
+
+            window.addEventListener("scroll", () => {
+                if (window.scrollY > 300) {
+                    scrollBtn.classList.add("show");
+                } else {
+                    scrollBtn.classList.remove("show");
+                }
+            });
+
+            scrollBtn.addEventListener("click", () => {
+                window.scrollTo({
+                    top: 0,
+                    behavior: "smooth"
+                });
+            });
+        </script>
+
+        <script>
+            (function () {
+                const TEMA_LIGHT = "tema-praia";
+                const TEMA_DARK = "tema-praia-dark";
+                const STORAGE_KEY = "tema-site";
+
+                const body = document.body;
+                const toggle = document.getElementById("themeToggle");
+
+                function aplicarTema(tema) {
+                    body.classList.remove(TEMA_LIGHT, TEMA_DARK);
+                    body.classList.add(tema);
+
+                    if (toggle) {
+                        toggle.checked = tema === TEMA_DARK;
+                    }
+                }
+
+                const temaGuardado = localStorage.getItem(STORAGE_KEY);
+
+                let temaInicial;
+
+                if (temaGuardado) {
+                    temaInicial = temaGuardado;
+                } else {
+                    const prefereDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+                    temaInicial = prefereDark ? TEMA_DARK : TEMA_LIGHT;
+                }
+
+                aplicarTema(temaInicial);
+
+                if (toggle) {
+                    toggle.addEventListener("change", function () {
+                        const novoTema = toggle.checked ? TEMA_DARK : TEMA_LIGHT;
+                        localStorage.setItem(STORAGE_KEY, novoTema);
+                        aplicarTema(novoTema);
+                    });
+                }
+            })();
+        </script>
+
+        <script src="js/translations.js"></script>
+        <script src="js/main.js"></script>
+    </body>
+</html>

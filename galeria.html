@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="pt">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Galeria | Aguda House</title>
+
+        <meta name="description" content="Galeria completa da Aguda House com fotografias do interior, quartos, cozinha, casas de banho, exterior e envolvente.">
+        <meta name="keywords" content="Aguda House, galeria, fotos, casa de férias, Praia da Aguda, alojamento">
+        <meta name="author" content="Aguda House">
+
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" rel="stylesheet">
+
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body class="tema-praia-dark">
+
+        <!-- NAVBAR -->
+        <nav class="navbar navbar-expand-lg navbar-light shadow-sm py-3 sticky-top">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <img src="img/logo-picasso.png" alt="Aguda House" class="logo">
+                </a>
+
+                <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+                    <span class="toggler-icon">
+                        <span></span>
+                    </span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+                        <li class="nav-item"><a class="nav-link" data-i18n="nav.about" href="index.html#sobre">Sobre</a></li>
+                        <li class="nav-item"><a class="nav-link" data-i18n="nav.photos" href="index.html#fotos">Fotos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="index.html#comodidades" data-i18n="nav.amenities">Comodidades</a></li>
+                        <li class="nav-item"><a class="nav-link" href="index.html#localizacao" data-i18n="nav.location">Localização</a></li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle d-flex align-items-center gap-2"
+                               href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                <img src="img/flag-pt.png" class="flag-icon" alt="Português" id="currentLanguageFlag">
+                                <span id="currentLanguageLabel">PT</span>
+                            </a>
+
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item d-flex align-items-center gap-2" href="#" data-lang="pt">
+                                        <img src="img/flag-pt.png" class="flag-icon" alt="Português">
+                                        Português
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a class="dropdown-item d-flex align-items-center gap-2" href="#" data-lang="en">
+                                        <img src="img/flag-en.png" class="flag-icon" alt="English">
+                                        English
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a class="dropdown-item d-flex align-items-center gap-2" href="#" data-lang="es">
+                                        <img src="img/flag-es.png" class="flag-icon" alt="Español">
+                                        Español
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="btn btn-brand ms-lg-3 mt-3 mt-lg-0" href="https://airbnb.com" target="_blank" rel="noopener noreferrer" data-i18n="nav.book">
+                                Reservar
+                            </a>
+                        </li>
+
+                        <li class="nav-item d-flex align-items-center ms-lg-3 mt-3 mt-lg-0">
+                            <div class="theme-switch">
+                                <input type="checkbox" id="themeToggle">
+                                <label for="themeToggle"></label>
+                            </div>
+                        </li>
+
+                    </ul>
+
+
+
+
+                </div>
+            </div>
+        </nav>
+
+        <header class="page-hero text-center">
+            <div class="container">
+                <div class="mb-3">
+                    <a href="index.html" class="btn btn-light btn-sm" data-i18n="gallery.backHome">
+                        ← Voltar à página principal
+                    </a>
+                </div>
+                <h1 class="fw-bold mb-3" data-i18n="gallery.hero.title">Galeria Completa</h1>
+                <p data-i18n="gallery.hero.text">
+                    Explora mais imagens da Aguda House, incluindo interior, quartos, cozinha,
+                    casas de banho, exterior, pátio e envolvente.
+                </p>
+            </div>
+        </header>
+
+        <main class="gallery-section">
+            <div class="container">
+
+                <div class="text-center mb-5">
+                    <h2 class="section-title" data-i18n="gallery.all.title">Todas as Fotografias</h2>
+                    <p class="section-subtitle" data-i18n="gallery.all.subtitle">
+                        Uma vista mais completa dos espaços e da experiência que a Aguda House oferece.
+                    </p>
+                </div>
+
+                <!-- CASA DE BANHO -->
+                <div class="gallery-block">
+                    <h3 class="gallery-label" data-i18n="gallery.bathroom.title">Casa de Banho</h3>
+
+                    <div class="row g-4">
+                        <div class="col-sm-6 col-lg-4">
+                            <a href="img/casa-de-banho.jpeg" class="galeria-item">
+                                <div class="gallery-card">
+                                    <img src="img/casa-de-banho.jpeg" alt="Casa-de-Banho" data-i18n-alt="gallery.bathroom.img">
+                                    <div class="gallery-caption" data-i18n="gallery.bathroom.caption">Casa de Banho</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-4">
+                            <a href="img/casa-de-banho2.jpeg" class="galeria-item">
+                                <div class="gallery-card">
+                                    <img src="img/casa-de-banho2.jpeg" alt="Casa-de-Banho" data-i18n-alt="gallery.bathroom.img">
+                                    <div class="gallery-caption" data-i18n="gallery.bathroom.caption">Casa de Banho</div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- COZINHA -->
+                <div class="gallery-block">
+                    <h3 class="gallery-label" data-i18n="gallery.kitchen.title">Cozinha</h3>
+
+                    <div class="row g-4">
+                        <div class="col-sm-6 col-lg-4">
+                            <a href="img/cozinha1.jpeg" class="galeria-item">
+                                <div class="gallery-card">
+                                    <img src="img/cozinha1.jpeg" alt="Cozinha" data-i18n-alt="gallery.kitchen.img">
+                                    <div class="gallery-caption" data-i18n="gallery.kitchen.caption">Cozinha</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-4">
+                            <a href="img/cozinha2.jpeg" class="galeria-item">
+                                <div class="gallery-card">
+                                    <img src="img/cozinha2.jpeg" alt="Cozinha" data-i18n-alt="gallery.kitchen.img">
+                                    <div class="gallery-caption" data-i18n="gallery.kitchen.caption">Cozinha</div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- QUARTOS -->
+                <div class="gallery-block">
+                    <h3 class="gallery-label" data-i18n="gallery.bedrooms.title">Quartos</h3>
+
+                    <div class="row g-4">
+
+                        <!-- Quarto 1 -->
+                        <div class="col-sm-6 col-lg-3">
+                            <a href="img/cama2.jpeg" class="galeria-item">
+                                <div class="gallery-card">
+                                    <img src="img/cama2.jpeg" alt="Quarto da Aguda House" data-i18n-alt="gallery.bedrooms.img1">
+                                    <div class="gallery-caption" data-i18n="gallery.bedrooms.room1">Quarto 1</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- Quarto 2 -->
+                        <div class="col-sm-6 col-lg-3">
+                            <a href="img/cama3.jpeg" class="galeria-item">
+                                <div class="gallery-card">
+                                    <img src="img/cama3.jpeg" alt="Quarto confortável da Aguda House" data-i18n-alt="gallery.bedrooms.img2">
+                                    <div class="gallery-caption" data-i18n="gallery.bedrooms.room2">Quarto 2</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- Quarto 3 -->
+                        <div class="col-sm-6 col-lg-3">
+                            <a href="img/cama4.jpeg" class="galeria-item">
+                                <div class="gallery-card">
+                                    <img src="img/cama4.jpeg" alt="Quarto luminoso da Aguda House" data-i18n-alt="gallery.bedrooms.img3">
+                                    <div class="gallery-caption" data-i18n="gallery.bedrooms.room3">Quarto 3</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- Detalhes -->
+                        <div class="col-sm-6 col-lg-3">
+                            <a href="img/cama5.jpeg" class="galeria-item">
+                                <div class="gallery-card">
+                                    <img src="img/cama5.jpeg" alt="Detalhe de quarto da Aguda House" data-i18n-alt="gallery.bedrooms.detailImg">
+                                    <div class="gallery-caption" data-i18n="gallery.bedrooms.detail">Detalhe do quarto</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-3">
+                            <a href="img/cama6.jpeg" class="galeria-item">
+                                <div class="gallery-card">
+                                    <img src="img/cama6.jpeg" alt="Detalhe de quarto da Aguda House" data-i18n-alt="gallery.bedrooms.detailImg">
+                                    <div class="gallery-caption" data-i18n="gallery.bedrooms.detail">Detalhe do quarto</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-3">
+                            <a href="img/cama1.jpeg" class="galeria-item">
+                                <div class="gallery-card">
+                                    <img src="img/cama1.jpeg" alt="Detalhe de quarto da Aguda House" data-i18n-alt="gallery.bedrooms.detailImg">
+                                    <div class="gallery-caption" data-i18n="gallery.bedrooms.detail">Detalhe do quarto</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-3">
+                            <a href="img/cama5.jpeg" class="galeria-item">
+                                <div class="gallery-card">
+                                    <img src="img/cama5.jpeg" alt="Detalhe de quarto da Aguda House" data-i18n-alt="gallery.bedrooms.detailImg">
+                                    <div class="gallery-caption" data-i18n="gallery.bedrooms.detail">Detalhe do quarto</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-3">
+                            <a href="img/cama7.jpeg" class="galeria-item">
+                                <div class="gallery-card">
+                                    <img src="img/cama7.jpeg" alt="Detalhe de quarto da Aguda House" data-i18n-alt="gallery.bedrooms.detailImg">
+                                    <div class="gallery-caption" data-i18n="gallery.bedrooms.detail">Detalhe do quarto</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-3">
+                            <a href="img/cama8.jpeg" class="galeria-item">
+                                <div class="gallery-card">
+                                    <img src="img/cama8.jpeg" alt="Detalhe de quarto da Aguda House" data-i18n-alt="gallery.bedrooms.detailImg">
+                                    <div class="gallery-caption" data-i18n="gallery.bedrooms.detail">Detalhe do quarto</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-3">
+                            <a href="img/cama9.jpeg" class="galeria-item">
+                                <div class="gallery-card">
+                                    <img src="img/cama9.jpeg" alt="Detalhe de quarto da Aguda House" data-i18n-alt="gallery.bedrooms.detailImg">
+                                    <div class="gallery-caption" data-i18n="gallery.bedrooms.detail">Detalhe do quarto</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-3">
+                            <a href="img/cama10.jpeg" class="galeria-item">
+                                <div class="gallery-card">
+                                    <img src="img/cama10.jpeg" alt="Detalhe de quarto da Aguda House" data-i18n-alt="gallery.bedrooms.detailImg">
+                                    <div class="gallery-caption" data-i18n="gallery.bedrooms.detail">Detalhe do quarto</div>
+                                </div>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- SALA -->
+                <div class="gallery-block">
+                    <h3 class="gallery-label" data-i18n="gallery.living.title">Sala de Estar</h3>
+
+                    <div class="row g-4">
+
+                        <!-- Grupo principal (sala) -->
+                        <div class="col-sm-6 col-lg-3">
+                            <a href="img/quadros2.jpeg" class="galeria-item">
+                                <div class="gallery-card">
+                                    <img src="img/quadros2.jpeg" alt="Sala da Aguda House" data-i18n-alt="gallery.living.img">
+                                    <div class="gallery-caption" data-i18n="gallery.living.detail">Detalhe da Sala</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-3">
+                            <a href="img/quadros1.jpeg" class="galeria-item">
+                                <div class="gallery-card">
+                                    <img src="img/quadros1.jpeg" alt="Sala da Aguda House" data-i18n-alt="gallery.living.img">
+                                    <div class="gallery-caption" data-i18n="gallery.living.detail">Detalhe da Sala</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-3">
+                            <a href="img/quadros3.jpeg" class="galeria-item">
+                                <div class="gallery-card">
+                                    <img src="img/quadros3.jpeg" alt="Sala da Aguda House" data-i18n-alt="gallery.living.img">
+                                    <div class="gallery-caption" data-i18n="gallery.living.detail">Detalhe da Sala</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- Sofás / detalhes -->
+                        <div class="col-sm-6 col-lg-3">
+                            <a href="img/sofa2.jpeg" class="galeria-item">
+                                <div class="gallery-card">
+                                    <img src="img/sofa2.jpeg" alt="Detalhe da Sala da Aguda House" data-i18n-alt="gallery.living.detailImg">
+                                    <div class="gallery-caption" data-i18n="gallery.living.detail">Detalhe da Sala</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-3">
+                            <a href="img/sofa1.jpeg" class="galeria-item">
+                                <div class="gallery-card">
+                                    <img src="img/sofa1.jpeg" alt="Detalhe da Sala da Aguda House" data-i18n-alt="gallery.living.detailImg">
+                                    <div class="gallery-caption" data-i18n="gallery.living.detail">Detalhe da Sala</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-3">
+                            <a href="img/sofa3.jpeg" class="galeria-item">
+                                <div class="gallery-card">
+                                    <img src="img/sofa3.jpeg" alt="Detalhe da Sala da Aguda House" data-i18n-alt="gallery.living.detailImg">
+                                    <div class="gallery-caption" data-i18n="gallery.living.detail">Detalhe da Sala</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-3">
+                            <a href="img/sofa4.jpeg" class="galeria-item">
+                                <div class="gallery-card">
+                                    <img src="img/sofa4.jpeg" alt="Detalhe da Sala da Aguda House" data-i18n-alt="gallery.living.detailImg">
+                                    <div class="gallery-caption" data-i18n="gallery.living.detail">Detalhe da Sala</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-3">
+                            <a href="img/sofa5.jpeg" class="galeria-item">
+                                <div class="gallery-card">
+                                    <img src="img/sofa5.jpeg" alt="Detalhe da Sala da Aguda House" data-i18n-alt="gallery.living.detailImg">
+                                    <div class="gallery-caption" data-i18n="gallery.living.detail">Detalhe da Sala</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- Outros detalhes -->
+                        <div class="col-sm-6 col-lg-3">
+                            <a href="img/cadeiras-sala.jpeg" class="galeria-item">
+                                <div class="gallery-card">
+                                    <img src="img/cadeiras-sala.jpeg" alt="Detalhe da Sala da Aguda House" data-i18n-alt="gallery.living.detailImg">
+                                    <div class="gallery-caption" data-i18n="gallery.living.detail">Detalhe da Sala</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-3">
+                            <a href="img/corredor.jpeg" class="galeria-item">
+                                <div class="gallery-card">
+                                    <img src="img/corredor.jpeg" alt="Detalhe da Sala da Aguda House" data-i18n-alt="gallery.living.detailImg">
+                                    <div class="gallery-caption" data-i18n="gallery.living.detail">Detalhe da Sala</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-3">
+                            <a href="img/sala-jantar2.jpeg" class="galeria-item">
+                                <div class="gallery-card">
+                                    <img src="img/sala-jantar2.jpeg" alt="Detalhe da Sala da Aguda House" data-i18n-alt="gallery.living.detailImg">
+                                    <div class="gallery-caption" data-i18n="gallery.living.detail">Detalhe da Sala</div>
+                                </div>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- EXTERIOR -->
+                <div class="gallery-block">
+                    <h3 class="gallery-label" data-i18n="gallery.exterior.title">Exterior e Pátio</h3>
+
+                    <div class="row g-4">
+
+                        <!-- Zona exterior -->
+                        <div class="col-sm-6 col-lg-4">
+                            <a href="img/zona-exterior.jpeg" class="galeria-item">
+                                <div class="gallery-card">
+                                    <img src="img/zona-exterior.jpeg" alt="Exterior da Aguda House" data-i18n-alt="gallery.exterior.img1">
+                                    <div class="gallery-caption" data-i18n="gallery.exterior.zone">Zona exterior</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- Pátio -->
+                        <div class="col-sm-6 col-lg-4">
+                            <a href="img/grande-patio.jpeg" class="galeria-item">
+                                <div class="gallery-card">
+                                    <img src="img/grande-patio.jpeg" alt="Pátio da Aguda House" data-i18n-alt="gallery.exterior.img2">
+                                    <div class="gallery-caption" data-i18n="gallery.exterior.patio">Grande pátio exterior</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- Barbecue -->
+                        <div class="col-sm-6 col-lg-4">
+                            <a href="img/barbacue.jpeg" class="galeria-item">
+                                <div class="gallery-card">
+                                    <img src="img/barbacue.jpeg" alt="Espaço exterior da Aguda House" data-i18n-alt="gallery.exterior.img3">
+                                    <div class="gallery-caption" data-i18n="gallery.exterior.bbq">Barbacue</div>
+                                </div>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="py-4 text-center">
+            <div class="container">
+                <p data-i18n="footer.text">
+                    © 2026 Aguda House – Todos os direitos reservados
+                </p>
+            </div>
+        </footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+        <script>
+            const lightbox = GLightbox({
+                selector: '.galeria-item'
+            });
+        </script>
+
+        <button id="scrollTopBtn" aria-label="Voltar ao topo">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M6 14L12 8L18 14" stroke="white" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+        </button>
+
+        <script>
+            const scrollBtn = document.getElementById("scrollTopBtn");
+
+            window.addEventListener("scroll", () => {
+                if (window.scrollY > 300) {
+                    scrollBtn.classList.add("show");
+                } else {
+                    scrollBtn.classList.remove("show");
+                }
+            });
+
+            scrollBtn.addEventListener("click", () => {
+                window.scrollTo({
+                    top: 0,
+                    behavior: "smooth"
+                });
+            });
+        </script>
+
+        <script>
+            (function () {
+                const TEMA_LIGHT = "tema-praia";
+                const TEMA_DARK = "tema-praia-dark";
+                const STORAGE_KEY = "tema-site";
+
+                const body = document.body;
+                const toggle = document.getElementById("themeToggle");
+
+                function aplicarTema(tema) {
+                    body.classList.remove(TEMA_LIGHT, TEMA_DARK);
+                    body.classList.add(tema);
+
+                    if (toggle) {
+                        toggle.checked = tema === TEMA_DARK;
+                    }
+                }
+
+                const temaGuardado = localStorage.getItem(STORAGE_KEY);
+
+                let temaInicial;
+
+                if (temaGuardado) {
+                    temaInicial = temaGuardado;
+                } else {
+                    const prefereDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+                    temaInicial = prefereDark ? TEMA_DARK : TEMA_LIGHT;
+                }
+
+                aplicarTema(temaInicial);
+
+                if (toggle) {
+                    toggle.addEventListener("change", function () {
+                        const novoTema = toggle.checked ? TEMA_DARK : TEMA_LIGHT;
+                        localStorage.setItem(STORAGE_KEY, novoTema);
+                        aplicarTema(novoTema);
+                    });
+                }
+            })();
+        </script>
+
+        <script src="js/translations.js"></script>
+        <script src="js/main.js"></script>
+
+
+    </body>
+</html>
